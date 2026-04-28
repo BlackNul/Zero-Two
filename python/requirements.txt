@@ -1,0 +1,3 @@
+# Python requirements for Zero Two
+# Additional dependencies can be added as Phase 1 progresses
+flask==3.0.0
