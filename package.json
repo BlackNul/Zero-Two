@@ -1,0 +1,26 @@
+{
+  "name": "zero-two",
+  "version": "1.0.0",
+  "description": "Zero Two — Personal AI Agent (Desktop Software)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "python-server": "cd python && python server.py"
+  },
+  "keywords": ["ai", "assistant", "desktop", "electron"],
+  "author": "Zero Two",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "axios": "^1.6.2",
+    "uuid": "^9.0.0",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3"
+  }
+}
